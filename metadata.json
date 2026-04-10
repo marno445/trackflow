@@ -1,0 +1,9 @@
+{
+  "name": "TrackFlow Cloud",
+  "description": "Professional tracking and link management system with secure cloud backend.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
